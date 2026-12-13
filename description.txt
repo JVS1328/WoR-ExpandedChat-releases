@@ -1,3 +1,4 @@
+https://www.nexusmods.com/warofrights/mods/19
 Expanded Chat adds the chat and voice controls War of Rights is missing.
 
 Text chat: choose what you see. Everyone, just your company, your company plus your side's officers, your side's officers and NCOs, or just the officers. Switch with F3 (or another key you pick), and the choice shows under the chat box. Each name gets its unit and company in front, like "10th US [A] - Name". Spectator and end-of-round chat is never filtered.
