@@ -1,0 +1,14 @@
+Expanded Chat 1.0.0
+
+Text chat
+- Chat shows: Everyone, My company, My company + officers, Officers and NCOs, or Officers. Server messages, your
+  own lines, and spectator / end-of-round chat always show.
+- Switch key (F3 by default; F10, F11, Insert, End, Pause, Scroll Lock or off) steps through them; the choice shows
+  under the chat box.
+- Unit and company tags in front of names: "10th US [A] - Name".
+
+Voice chat
+- Sliders for your own company's officers, NCOs and everyone else, the rest of your side (the same three), the other
+  side, and Steam friends. Officers and NCOs start at 125.
+- Voice louder / quieter, Set voice volume and Reset voice volume on a player's name (tab menu or E), saved per player.
+- My mic volume (25 to 300), heard in Test Microphone too; the server's loudness limit still applies.

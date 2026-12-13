@@ -1,0 +1,9 @@
+Expanded Chat adds the chat and voice controls War of Rights is missing.
+
+Text chat: choose what you see. Everyone, just your company, your company plus your side's officers, your side's officers and NCOs, or just the officers. Switch with F3 (or another key you pick), and the choice shows under the chat box. Each name gets its unit and company in front, like "10th US [A] - Name". Spectator and end-of-round chat is never filtered.
+
+Voice chat: set how loud groups of players are to you. Your own company's officers, NCOs and everyone else, the same for the rest of your side, the other side, and your Steam friends. Officers and NCOs start a little louder. Click a player's name in the tab menu (or press E on them) to make that one player louder or quieter, type an exact volume, or reset it; that's remembered for next time. There's also a slider for your own mic volume, which Test Microphone plays back.
+
+It only changes what you see and hear (and how loud your own mic is). Settings are in Options > Gameplay.
+
+Install it like any mod through the Mod Manager, or drop d3dcompiler_47.dll into War of Rights\bin\win_x64. It works on its own and alongside the other mods. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, that part turns itself off until it's updated.
