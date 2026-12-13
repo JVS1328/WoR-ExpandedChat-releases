@@ -5,8 +5,7 @@ company and rank, unit tags on names, voice volume by group and per player, and 
 [WoR Mod Manager](https://github.com/JVS1328/WoR-ModManager-releases). The mod's source lives in a private repo; this
 repo only holds what players download.
 
-Expanded Chat is a client-side proxy DLL (`d3dcompiler_47.dll`) that installs into `War of Rights\bin\win_x64`, next to
-the other proxy-DLL mods. It only changes what the player sees and hears (and their own mic volume).
+Expanded Chat is a client-side DLL (`ExpandedChat.dll`) that installs into `War of Rights\bin\win_x64\mods`, loaded by the WoR Mod Loader (`winmm.dll`, which the Mod Manager installs). It only changes what the player sees and hears (and their own mic volume).
 
 ## What the manager reads
 
@@ -14,12 +13,12 @@ the other proxy-DLL mods. It only changes what the player sees and hears (and th
 |---|---|---|
 | `thumbnail.png` | this repo | Picture on the mod's card (16:9). |
 | `description.txt` | this repo | Card text. |
-| `manifest.txt` | this repo | The current version: `d3dcompiler_47.dll` with its checksum and the release that holds it. Written by `release.ps1`. |
-| Releases | Releases tab | Tag = version (`v1.0.0`). Each holds `d3dcompiler_47.dll` + `changelog.txt` + `gamebuild.txt`. |
+| `manifest.txt` | this repo | The current version: `ExpandedChat.dll` with its checksum and the release that holds it. Written by `release.ps1`. |
+| Releases | Releases tab | Tag = version (`v1.0.0`). Each holds `ExpandedChat.dll` + `changelog.txt` + `gamebuild.txt`. |
 
 ## Releasing a new version
 
-1. Build `d3dcompiler_47.dll` in the source repo (`.\build.bat`).
+1. Build `ExpandedChat.dll` in the source repo (`.\build.bat`).
 2. Write this version's notes in `changelog.txt`.
 3. `.\release.ps1 1.0.1 -DryRun` to check, then `.\release.ps1 1.0.1` to publish.
 
