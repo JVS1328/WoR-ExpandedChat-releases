@@ -1,0 +1,2 @@
+version v1.0.0
+ExpandedChat.dll 259072 b0bd1ff4386c19e8fbe606019ea99d8e968b7ba62c32d9aec14c4c7384edc0e7 v1.0.0
